@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel">
+        <div class="intro">
+          <p class="eyebrow">Agenda</p>
+          <h1>Contatos</h1>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label for="name">Nome</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Digite o nome"
+            autocomplete="name"
+            required
+          />
+
+          <label for="phone">Telefone</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            placeholder="(00) 00000-0000"
+            autocomplete="tel"
+            required
+          />
+
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+
+      <section class="table-wrap" aria-label="Lista de contatos cadastrados">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Telefone</th>
+            </tr>
+          </thead>
+          <tbody id="contactsTable">
+            <tr class="empty-row">
+              <td colspan="2">Nenhum contato cadastrado.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
